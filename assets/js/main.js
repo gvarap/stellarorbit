@@ -93,6 +93,23 @@
     });
   });
 
+  // Milestone cards: arrow buttons scroll the row and disable at either end.
+  var row = document.querySelector(".mc-row");
+  if (row) {
+    var prev = document.querySelector('.mc-btn[data-dir="-1"]'), nxt = document.querySelector('.mc-btn[data-dir="1"]');
+    var step = function () { var c = row.querySelector(".mc"); return c ? c.getBoundingClientRect().width + 16 : row.clientWidth; };
+    var ends = function () {
+      if (prev) prev.disabled = row.scrollLeft <= 2;
+      if (nxt) nxt.disabled = row.scrollLeft + row.clientWidth >= row.scrollWidth - 2;
+    };
+    [prev, nxt].forEach(function (b) {
+      if (b) b.addEventListener("click", function () { row.scrollBy({ left: step() * +b.getAttribute("data-dir"), behavior: "smooth" }); });
+    });
+    row.addEventListener("scroll", ends, { passive: true });
+    window.addEventListener("resize", ends);
+    ends();
+  }
+
   // Gentle parallax on the hero photo (skipped when reduced motion is requested).
   var bg = document.querySelector(".hero-bg");
   if (bg && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
