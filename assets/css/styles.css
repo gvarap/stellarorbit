@@ -1,13 +1,13 @@
 /* Stellar Orbit — styles */
-@font-face{font-family:Geist;src:url("../fonts/geist-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Geist;src:url("../fonts/geist-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Geist;src:url("../fonts/geist-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Geist;src:url("../fonts/geist-latin-400-normal.woff2?v=b0b1001023") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Geist;src:url("../fonts/geist-latin-500-normal.woff2?v=a842b03c57") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Geist;src:url("../fonts/geist-latin-600-normal.woff2?v=9a2135612c") format("woff2");font-weight:600;font-display:swap}
 
 :root{
   --bg:#fff;--ink:#0A1424;--mute:#46526A;--line:#0A142414;--blue:#1557E6;--blue-d:#0B44BD;
   --glass:#ffffffeb;--chip:#ffffffd9;--btn2:#fff;--shadow:#0A14244d;
   --card:#fff;--shell:#ffffffa6;--tile:#F7F9FC;--glow:#1557E614;--tint:#F3F6FB;--grid:#0A14240d;
-  --hero-img:url("../img/hero-light.webp");--hero-pos:center 38%;
+  --hero-img:url("../img/hero-light.webp?v=c345b0e1c1");--hero-pos:center 38%;
   --hero-fade:linear-gradient(180deg,#ffffff26 0%,#ffffff00 18%,#ffffff00 42%,#ffffffb8 70%,#fff 94%);
   color-scheme:light;
 }
@@ -15,11 +15,11 @@
   --bg:#02050D;--ink:#fff;--mute:#B4BFD3;--line:#ffffff1f;
   --glass:#0B1222b8;--chip:#ffffff10;--btn2:#0B1222a6;--shadow:#00000099;
   --card:#0A1120;--shell:#ffffff08;--tile:#ffffff06;--glow:#3B7BFF26;--tint:#060C1C;--grid:#ffffff0a;
-  --hero-img:url("../img/hero-dark.webp");--hero-pos:center 72%;
+  --hero-img:url("../img/hero-dark.webp?v=4efcb9bd68");--hero-pos:center 72%;
   --hero-fade:linear-gradient(180deg,#02050Dd9 0%,#02050D66 40%,#02050D14 66%,#02050D80 86%,#02050D 100%);
   color-scheme:dark;
 }
-@media (max-width:820px){:root{--hero-img:url("../img/hero-light-1200.webp")}.dk{--hero-img:url("../img/hero-dark-1200.webp")}}
+@media (max-width:820px){:root{--hero-img:url("../img/hero-light-1200.webp?v=2c38385c57")}.dk{--hero-img:url("../img/hero-dark-1200.webp?v=e185176071")}}
 
 *,*:before,*:after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:110px;background:var(--bg)}
