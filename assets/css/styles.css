@@ -258,6 +258,11 @@ html:not(.js) .map .arc{stroke-dashoffset:0}
 #leadership .biz-card{border-radius:8px;box-shadow:0 0 0 1px var(--line)}
 .dk #leadership .biz-shell{box-shadow:none}
 @media (prefers-reduced-motion:reduce){#leadership .biz-shell{transition:none}}
+/* Mobile: plain border only, no colourful edge */
+@media (max-width:640px){
+  #leadership .biz-shell{padding:0;border:0;background:none;box-shadow:none;border-radius:12px}
+  #leadership .biz-card{border-radius:12px;box-shadow:0 0 0 1px var(--line)}
+}
 
 /* Scroll reveal (only when JS is running) */
 .js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
