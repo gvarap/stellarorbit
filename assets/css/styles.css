@@ -284,3 +284,43 @@ html:not(.js) .map .arc{stroke-dashoffset:0}
   .call{padding:0;background:none;box-shadow:none;backdrop-filter:none}.call-in{border-radius:20px;padding:6px}.call-st{padding:16px 16px 12px}.call-st>span{display:none}.call-ln{padding:14px 14px;gap:14px}.call-tx strong{font-size:17px}.call-in hr{margin:0 14px}
 }
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+
+/* Businesses — Nova Orbit (full-width card with holdings over 1%) */
+.biz-wide{grid-column:1/-1}
+.biz-card.nova{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px}
+.nova-main{display:flex;flex-direction:column;gap:20px;min-width:0}
+.nova .biz-logo img{height:32px;width:auto;display:block}
+.no-d{display:none!important}.dk .no-l{display:none!important}.dk .no-d{display:block!important}
+.biz-card .nova-cap .cap{margin:-2px 0 0;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;color:var(--ink);font-size:inherit}
+.nova-cap .cap strong{font-size:32px;line-height:1;letter-spacing:-.04em;font-weight:600;font-variant-numeric:tabular-nums}
+.nova-cap .cap span{font-size:15px;font-weight:500;color:var(--blue)}.dk .nova-cap .cap span{color:#8FB3FF}
+.biz-card.nova .nova-cap h3{margin:14px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:21px;line-height:1.25;letter-spacing:-.03em}
+.nova .biz-ft{margin-top:auto}
+.nova-hold{min-width:0;padding-left:44px;border-left:1px solid var(--line);display:flex;flex-direction:column}
+.hold-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
+.hold-h h4{margin:0;font-size:12.5px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+.biz-card .hold-h p{margin:0;font-size:13px}
+.hold{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hold li{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:10px;background:var(--card);box-shadow:0 0 0 1px var(--line);transition:box-shadow .2s}
+.hold li:hover{box-shadow:0 0 0 1px #2F7BFF80}
+.hold-logo{flex:0 0 88px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:6px;background:#fff}
+.dk .hold-logo{padding:0 6px}
+.hold-logo img{max-width:100%;max-height:40px;width:auto;height:auto}
+.hold-tx{display:flex;flex-direction:column;min-width:0}
+.hold-tx b{font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1.35}
+.hold-tx span{font-size:13px;line-height:1.4;color:var(--mute)}
+.biz-card .hold-note{margin:16px 0 0;font-size:12.5px;line-height:1.5}
+@media (max-width:900px){
+  .biz-card.nova{grid-template-columns:1fr;gap:28px}
+  .nova-hold{padding:24px 0 0;border-left:0;border-top:1px solid var(--line)}
+}
+@media (max-width:640px){
+  .nova-cap .cap strong{font-size:28px}.nova-cap .cap span{font-size:14px}
+  .biz-card.nova .nova-cap h3{margin-top:12px;padding-top:14px;font-size:19px}
+  .hold{gap:10px}
+  .hold li{flex-direction:column;align-items:flex-start;gap:8px;padding:12px}
+  .hold-logo{flex:none;width:100%;height:40px;justify-content:flex-start}.dk .hold-logo{justify-content:center}
+  .hold-logo img{max-height:34px}
+  .hold-tx b{font-size:14px}.hold-tx span{font-size:12.5px}
+  .biz-card .hold-note{font-size:12px}
+}
