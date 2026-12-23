@@ -324,3 +324,4 @@ html:not(.js) .map .arc{stroke-dashoffset:0}
   .hold-tx b{font-size:14px}.hold-tx span{font-size:12.5px}
   .biz-card .hold-note{font-size:12px}
 }
+.sec-h.sec-h-c{grid-template-columns:1fr;justify-items:center;text-align:center}
